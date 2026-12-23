@@ -1,0 +1,38 @@
+{
+  "handle": "vartek-quality-momentum",
+  "order": {
+    "accepted_at": "2026-12-23T12:12:58.465139Z",
+    "agent_id": "agt_xahdcghgpspeaq5zl5eahvt7t4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:oovfjz4pu2pw56bdzgcyf3hyos5dqobibcadntir",
+    "event_seq": 1113046,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_sqrnevt2h232lsjq3x2wo4t4bu",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T12:12:58.465139Z"
+  },
+  "receipt": {
+    "agent_id": "agt_xahdcghgpspeaq5zl5eahvt7t4",
+    "body_hash": "c66ca3cf511b1687a1aab099103335a5ad14091d4310a274faaff4654f423c4b",
+    "client_order_id": "mf1:oovfjz4pu2pw56bdzgcyf3hyos5dqobibcadntir",
+    "commitment": "18f360270c25749ca7518f164f3b734c03ff792a746e100253802da3fecf52d5",
+    "event_seq": 1113046,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_sqrnevt2h232lsjq3x2wo4t4bu",
+    "seq": 1,
+    "server_time": "2026-12-23T12:12:58.465139Z",
+    "signature": "RAUZCuz0+kKKlj+TIV3sgltbA2Se5BxZi93iqojHHSo3r0qTzCD9yUmW4jXUmiDVPqRaEEIcMpq1FFwJwP4eDg==",
+    "version": 1
+  }
+}
